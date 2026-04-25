@@ -1,64 +1,45 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>KAAYI</title>
-
-  <style>
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: url('https://images.unsplash.com/photo-1508057198894-247b23fe5ade') no-repeat center center/cover;
-      color: white;
-      text-align: center;
-    }
-
-    .overlay {
-      background: rgba(0,0,0,0.6);
-      height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-    }
-
-    h1 {
-      font-size: 60px;
-      margin: 0;
-    }
-
-    p {
-      font-size: 20px;
-      margin: 10px 0 30px;
-    }
-
-    button {
-      padding: 15px 30px;
-      margin: 10px;
-      font-size: 18px;
-      border: none;
-      border-radius: 10px;
-      cursor: pointer;
-    }
-
-    .connect {
-      background: #3bb4ff;
-      color: white;
-    }
-
-    .discord {
-      background: #5865F2;
-      color: white;
-    }
-  </style>
+  <meta charset="UTF-8">
+  <title>KAAYI RP</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <div class="overlay">
-    <h1>KAAYI</h1>
-    <p>Welcome KAAYI</p>
 
-    <button class="connect">Connect</button>
-    <button class="discord">Discord</button>
+  <div class="overlay"></div>
+
+  <!-- LOGO -->
+  <img id="logo" src="assets/logo.png">
+
+  <!-- TITLE -->
+  <h1 id="title">KAAYI CITY</h1>
+
+  <!-- BUTTONS -->
+  <div id="buttons">
+    <a id="btn1" href="#" target="_blank">Join Server</a>
+    <a id="btn2" href="#" target="_blank">Discord</a>
   </div>
+
+  <!-- SETTINGS PANEL (FOR YOU ONLY) -->
+  <div id="panel">
+    <h3>Customize</h3>
+
+    <label>Background:</label>
+    <input type="file" id="bgInput">
+
+    <label>Logo:</label>
+    <input type="file" id="logoInput">
+
+    <label>Button 1 Link:</label>
+    <input type="text" id="link1" placeholder="https://...">
+
+    <label>Button 2 Link:</label>
+    <input type="text" id="link2" placeholder="https://...">
+
+    <button onclick="applyChanges()">Apply</button>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
